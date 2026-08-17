@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_chartodate_macro",
+  "source_file": "SAS_utils.sas",
+  "source_blob_sha": "c986a91e8decfc832f374cfc878d9e24e0ebf7de",
+  "source_commit": "017bde8943d4757366f3d95d6ebe0fb1502ec73a",
+  "notes": "The %chartodate macro (batch character-to-date conversion over the birth_date/death_date/graduate_date/marry_date/vacation_date list). Original macro was never wrapped in a DATA step and the %let vars line was missing its semicolon; wrapped the generated format/vtype/drop/rename code in a DATA step against a mock dataset mixing character and numeric date columns, keeping the same vtype()-driven branch."
+}

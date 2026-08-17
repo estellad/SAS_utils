@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_flag_genes_macro",
+  "source_file": "SAS_utils.sas",
+  "source_blob_sha": "c986a91e8decfc832f374cfc878d9e24e0ebf7de",
+  "source_commit": "017bde8943d4757366f3d95d6ebe0fb1502ec73a",
+  "notes": "The %flag_genes macro (SAS loop through vars with the same prefix, over the kras/pdl1/clb/nras/naf/tet2/smcla/asxl1/runx1 gene_list). Original macro was defined as %flag_genes but invoked as the never-defined %flag_mutations, and had no tobe_flagged input dataset; fixed the macro-name mismatch and added a small mock tobe_flagged dataset with the *fl character flags the %scan()-generated code reads, keeping the generated fl_&gene./fl_&gene._miss logic as written."
+}

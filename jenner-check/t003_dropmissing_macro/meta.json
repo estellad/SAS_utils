@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dropmissing_macro",
+  "source_file": "SAS_utils.sas",
+  "source_blob_sha": "c986a91e8decfc832f374cfc878d9e24e0ebf7de",
+  "source_commit": "017bde8943d4757366f3d95d6ebe0fb1502ec73a",
+  "notes": "The %dropmissing macro (contents -> means -> transpose -> sql -> data drop pipeline to remove all-missing columns). Original had a malformed parameter list ('in data, outdate' split by a stray space), 'proc content' instead of 'proc contents', curly quotes in the PROC SQL SEPARATED BY clauses, and an invalid OUTPUT statement; fixed the parameter names, PROC name, quoting, and OUTPUT statement, and ran against a mock dataset with one all-missing column."
+}

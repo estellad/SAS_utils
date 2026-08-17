@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA dataset_messy
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote dataset_messy (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=dataset_messy
+
+NOTE: PROC CONTENTS: OUT=cont created with 4 variables
+NOTE: PROC CONTENTS: data=dataset_messy obs=4 vars=4 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable NAMELIST = id score1 score2 score3
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset maxout has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=maxout
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_e504ce18d7a34936aec822fc902e8c7c/work/5fa19074-3409-4d6a-b531-918cecf98f0c/max_col.avro.
+NOTE: PROC SQL 
+
+NOTE: Macro variable DEL = score2
+NOTE: PROC SQL statement used.
+NOTE: DATA dataset_useful
+
+
+NOTE: Read 4 rows from dataset_messy.
+NOTE: Wrote dataset_useful (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dataset_useful
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
