@@ -1,0 +1,9 @@
+
+  Obs  id  product  amount
+-----  --  -------  ------
+    1   1  widget     10.5
+    2   2  gadget       22
+    3   3  gizmo      7.25
+    4   4  widget    15.75
+    5   5  gadget       30
+

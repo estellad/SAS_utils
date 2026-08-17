@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA something
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote something (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC EXPORT data=something outfile=./output/Something.csv
+
+NOTE: Exported 5 rows to ./output/Something.csv.
+NOTE: PROC PRINT data=something
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

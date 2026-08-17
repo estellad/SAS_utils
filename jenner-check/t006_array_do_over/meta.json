@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_array_do_over",
+  "source_file": "SAS_utils.sas",
+  "source_blob_sha": "c986a91e8decfc832f374cfc878d9e24e0ebf7de",
+  "source_commit": "017bde8943d4757366f3d95d6ebe0fb1502ec73a",
+  "notes": "The final ARRAY + DO OVER section (var_high/short_var/tomorrow/still/not/holiday, zeroing anything not equal to 1). Original was a bare array + do-over with no DATA step and no source variables; wrapped the same ARRAY/DO OVER statements in a DATA step over a small mock dataset with those exact six variable names as 0/1 flags."
+}

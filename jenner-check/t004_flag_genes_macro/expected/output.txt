@@ -1,0 +1,7 @@
+
+  Obs  fl_kras  fl_kras_miss  fl_pdl1  fl_pdl1_miss  fl_clb  fl_clb_miss  fl_nras  fl_nras_miss  fl_naf  fl_naf_miss  fl_tet2  fl_tet2_miss  fl_smcla  fl_smcla_miss  fl_asxl1  fl_asxl1_miss  fl_runx1  fl_runx1_miss  fl_tot_n  fl_tot_miss
+-----  -------  ------------  -------  ------------  ------  -----------  -------  ------------  ------  -----------  -------  ------------  --------  -------------  --------  -------------  --------  -------------  --------  -----------
+    1        1             0        0             0       0            1        1             0       0            0        1             0         0              1         0              0         1              0         1            0
+    2        0             0        1             0       1            0        0             1       1            0        0             0         1              0         1              0         0              0         1            0
+    3        1             0        0             1       0            0        1             0       1            0        0             0         0              0         0              1         1              0         1            0
+

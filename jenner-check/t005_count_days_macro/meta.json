@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_count_days_macro",
+  "source_file": "SAS_utils.sas",
+  "source_blob_sha": "c986a91e8decfc832f374cfc878d9e24e0ebf7de",
+  "source_commit": "017bde8943d4757366f3d95d6ebe0fb1502ec73a",
+  "notes": "The %count_days macro (indexed %do loop with a %eval(&i.+1) look-ahead over a_day&i._num/a_day&i._cat). Original macro was never wrapped in a DATA step, used a bare 'to' instead of the documented '%to' keyword in the %do, and used a bare %eval(i+1) instead of %eval(&i.+1) (both are documented-invalid macro syntax, confirmed against the SAS 9.4 macro language reference). Fixed both, built the mock a_day1_num..a_day21_num/a_day1_cat..a_day20_cat inputs with an explicit %do/%to generator, and kept the same look-ahead-by-one logic."
+}

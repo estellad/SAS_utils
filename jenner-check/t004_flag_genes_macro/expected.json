@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T22:00:00Z",
+  "_captured_run_id": "r_080c7ffd632147dcb0596662273e7d6b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tobe_flagged (3 rows, 9 columns).",
+    "NOTE: Wrote finished_flagging (3 rows, 20 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 20 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

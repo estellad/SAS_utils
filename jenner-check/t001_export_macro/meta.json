@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_export_macro",
+  "source_file": "SAS_utils.sas",
+  "source_blob_sha": "c986a91e8decfc832f374cfc878d9e24e0ebf7de",
+  "source_commit": "017bde8943d4757366f3d95d6ebe0fb1502ec73a",
+  "notes": "The %export macro (PROC EXPORT to .csv/.xlsx). Original used curly smart-quotes as string delimiters (unparseable) and an unterminated %if with no closing PROC EXPORT; straightened quotes, closed the macro body, redirected OUTFILE to a relative ./output path, and ran the same %export(dataset=, name=, sheet=, type=) call against a small mock 'something' dataset."
+}

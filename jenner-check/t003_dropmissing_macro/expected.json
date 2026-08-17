@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T22:00:00Z",
+  "_captured_run_id": "r_e504ce18d7a34936aec822fc902e8c7c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dataset_messy (4 rows, 4 columns).",
+    "NOTE: PROC CONTENTS: OUT=cont created with 4 variables",
+    "NOTE: Macro variable NAMELIST = id score1 score2 score3",
+    "NOTE: Macro variable DEL = score2",
+    "NOTE: Wrote dataset_useful (4 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
